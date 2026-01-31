@@ -5,7 +5,7 @@ This workspace merges transactional orders with user and restaurant master data
 - `orders.csv`: transactional orders
 - `users.json`: user master data
 - `restaurants.sql`: restaurant master data
-- `final_food_delivery_dataset.csv`: merged output (generated)
+- `final_food_delivery_dataset.csv`: merged output 
 
 ## Run
 1) Build the merged dataset
